@@ -1,0 +1,45 @@
+body {
+    margin-top: 100px;
+    background-color: red;
+}
+
+.calculator {
+    position: relative;
+    margin: auto;
+    padding: 0;
+    display: inline-block;
+    width: 400px;
+    background-color: gray;
+    box-shadow: 5px, 10px, 6px, 9px;
+    left: 35%;
+}
+.calculatorRow {
+    text-align: center;
+}
+.calculatorRow .display {
+    display: table;
+    width: 90%;
+    background-color: white;
+    text-align: right;
+    font-size: 24px;
+    padding-right: 12px;
+    margin-left: 12px;  
+    border: 1px solid gray;
+    color: gray;
+}
+.calculatorRow div {
+    text-align: center;
+    display: inline-block;
+    font-weight: bold;
+    border: 1px solid gray;
+    background-color: white;
+    padding: 10px 0;
+    margin: 9px 6px;
+    border-radius: 15px;
+    box-shadow: 2px 2px;
+    width: 50px;
+}
+.buttonEqual {
+    width: 112px !important;
+    margin-left: 5px !important;
+}

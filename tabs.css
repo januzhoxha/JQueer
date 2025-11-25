@@ -1,0 +1,11 @@
+.tabContent {
+    display: none;
+}
+
+.tabContentActive {
+    display: block;
+}
+
+.tabButtonActive {
+    background-color: lightblue;
+}

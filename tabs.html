@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="tabs.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script async defer src="tabs.js"></script>
+    <title>Document</title>
+</head>
+
+<body><!--Qita skum dit me bo, menojsha njehere mos duhet tabat pernime mi ndrru hina ne stack overflow se qitke eventin per tabs kshtu qe me buttona e bona.https://stackoverflow.com/questions/1038643/event-for-when-user-switches-browser-tabs-->
+    <div class="tabContainer">
+        <div class="tabButtons">
+            <button class="tabButtonActive" data-tab="tab1">Tab 1</button>
+            <button class="tabButton" data-tab="tab2">Tab 2</button>
+            <button class="tabButton" data-tab="tab3">Tab 3</button>
+        </div>
+
+        <div class="tabContentContainer">
+            <div id="tab1" class="tabContentActive">
+                <h2>Content for Tab 1</h2>
+                <p>This is the content for the first tab.</p>
+            </div>
+            <div id="tab2" class="tabContent">
+                <h2>Content for Tab 2</h2>
+                <p>This is the content for the second tab.</p>
+            </div>
+            <div id="tab3" class="tabContent">
+                <h2>Content for Tab 3</h2>
+                <p>This is the content for the third tab.</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
